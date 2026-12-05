@@ -1,9 +1,5 @@
 # Packer AMI README
 
-This README documents the Packer AMI configuration in this directory. For the original short build instructions, see [README.md](./README.md).
-
-For the Terraform project that uses the AMI and EC2 instances, see the [project README](../README.md) and [Terraform-specific README](../README.terraform.md).
-
 ## Packer Files
 
 | File | Purpose |
