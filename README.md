@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Packer AMI README
 
 This README documents the Packer AMI configuration in this directory. For the original short build instructions, see [README.md](./README.md).
@@ -57,3 +58,6 @@ ubuntu/images/hvm-ssd-gp3/ubuntu-noble-24.04-amd64-server-*
 ```
 
 The template also contains commented patterns for Ubuntu 20.04 and 18.04. See `aws_linux_image.pkr.hcl` for those examples.
+=======
+# packer-demo
+>>>>>>> 60cc8145f52133601a6a965712baaf9c349e0826
