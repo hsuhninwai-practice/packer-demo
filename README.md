@@ -24,7 +24,6 @@ The `ami_groups = ["all"]` line is commented out, so the AMI is private unless i
 ## Build
 
 ```bash
-cd amis
 packer init .
 packer validate -var-file="variables.pkrvars.hcl" .
 packer build -var-file="variables.pkrvars.hcl" .
