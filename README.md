@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Packer AMI README
 
 This README documents the Packer AMI configuration in this directory. For the original short build instructions, see [README.md](./README.md).
@@ -56,4 +55,3 @@ The active source pattern is:
 ```text
 ubuntu/images/hvm-ssd-gp3/ubuntu-noble-24.04-amd64-server-*
 ```
-=======
